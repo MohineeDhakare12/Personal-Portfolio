@@ -1,4 +1,4 @@
-# Personal Portfolio Website — Priyanka Roy
+# Personal Portfolio Website — Mohinee Dhakare
 
 A responsive personal developer portfolio built with **HTML, CSS, and JavaScript**,
 following professional coding practices and responsive design principles.
@@ -51,4 +51,4 @@ Personal-Portfolio/
 - Add scroll-reveal animations for section entrances
 
 ## 👩‍💻 Author
-Priyanka Roy
+Mohinee Dhakare
