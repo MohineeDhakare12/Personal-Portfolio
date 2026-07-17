@@ -15,7 +15,7 @@ friendly animated character in the hero section welcoming visitors.
 
 ## ✨ Features
 - Responsive layout for desktop, tablet, and mobile (with hamburger menu)
-- Animated SVG character (a girl with curly hair) that waves hello on page load
+- Animated SVG character (a girl) that waves hello on page load
   and re-waves periodically — used in place of a profile photo
 - Typing animation cycling through role titles
 - Dark / Light mode toggle (saved in localStorage)
